@@ -22,7 +22,11 @@ https://github.com/czbiohub-sf/napari-iohub/assets/67518483/2cbb4e6d-3016-462c-9
 
 A well can be viewed as a stitched (slower) or a stacked (faster) image of all the FOVs in it.
 
+### Stitched view
+
 https://github.com/czbiohub-sf/napari-iohub/assets/67518483/c9b52298-6840-4506-896f-af4a2e990dcf
+
+### Stacked view
 
 https://github.com/czbiohub-sf/napari-iohub/assets/67518483/64ef6fbb-314e-4df3-841a-fc196420ae03
 
