@@ -12,17 +12,17 @@ Load the Anaconda module:
 module load anaconda/2022.05
 ```
 
-Make a new environment:
+Make a new environment in your `/hpc/mydata/first.last` folder. We recommend using this folder because each user has 1 TB of space. The home directories are small (32GB) and meant to hold only configurations. They are not large enough to hold python environments.  
 
 ```sh
 # this command will ask for user confirmation
-mamba create -n napari-iohub python=3.11
+mamba create -p /hpc/mydata/<first.last>/envs/ndutils python=3.11
 ```
 
 Activate the new environment:
 
 ```sh
-mamba activate napari-iohub
+mamba activate /hpc/mydata/<first.last>/envs/ndutils
 ```
 
 From now on, all of the commands should be executed in this environment.
@@ -65,6 +65,13 @@ Then install the downloaded package with `pip`:
 
 ```sh
 pip install napari-iohub
+```
+
+You may also want to install a few other napari plugins, each of which can be installed via pip:
+We recommend `napari-animation` for making movies.
+
+```sh
+pip install napari-animation
 ```
 
 Then launch napari with the plugin's main widget:
