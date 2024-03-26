@@ -1,7 +1,7 @@
 Welcome to the napari-iohub wiki!
 
-Documentation of widgets:
+## Usage guides for widgets
 
 - [View Plates and wells](https://github.com/czbiohub-sf/napari-iohub/wiki/View-plates-and-wells-in-an-HCS-dataset)
 
-- Edit label images
+- [Edit label images](https://github.com/czbiohub-sf/napari-iohub/wiki/View-plates-and-wells-in-an-HCS-dataset)
