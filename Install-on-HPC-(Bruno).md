@@ -67,15 +67,25 @@ Then install the downloaded package with `pip`:
 pip install napari-iohub
 ```
 
-You may also want to install a few other napari plugins, each of which can be installed via pip:
-We recommend `napari-animation` for making movies.
-
-```sh
-pip install napari-animation
-```
-
 Then launch napari with the plugin's main widget:
 
 ```sh
 napari --with napari-iohub
+```
+
+## Install other napari plugins
+
+Napari has a rich plugin ecosystem.
+Below are some useful plugins for microscopy data.
+
+`napari-ome-zarr` (no GUI) for opening OME-Zarr datasets via CLI or drag-and-drop:
+
+```sh
+pip install napari-ome-zarr
+```
+
+`napari-animation` (has GUI) for making movies:
+
+```sh
+pip install napari-animation
 ```
