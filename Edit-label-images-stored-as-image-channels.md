@@ -7,7 +7,7 @@ The dataset must have one channel that contains labels, where the integer pixel 
 ### From CLI
 
 ```sh
-napari -w napari-iohub "Edit labels"
+napari --with napari-iohub "Edit labels"
 ```
 
 ### From GUI
