@@ -24,6 +24,8 @@ https://github.com/czbiohub-sf/napari-iohub/assets/67518483/531cc929-40cd-413a-8
 
 Use napari tools to edit the labels layer.
 
+https://github.com/czbiohub-sf/napari-iohub/assets/67518483/ef9028fd-d53c-4e4c-a621-6883e3d2def5
+
 ### Tips
 
 Napari has built-in key bindings for frequent operations in annotation. For example, when a labels layer is selected:
@@ -37,3 +39,5 @@ Napari has built-in key bindings for frequent operations in annotation. For exam
 For _**each time point**_, click 'Save' to save the work. This will only save the current time point in the current FOV.
 - If the save path is the same as input, this will edit in-place. A warning will be issued. The labels will be casted to the same data type of the original array, even if it is not an integer type.
 - If the save path is a new zarr store, the unsaved timepoints and FOVs in the source dataset will not appear in the saved annotations.
+
+https://github.com/czbiohub-sf/napari-iohub/assets/67518483/3f7bedbf-ac19-4bda-9a27-cfee6af54acd
