@@ -41,3 +41,8 @@ For _**each time point**_, click 'Save' to save the work. This will only save th
 - If the save path is a new zarr store, the unsaved timepoints and FOVs in the source dataset will not appear in the saved annotations.
 
 https://github.com/czbiohub-sf/napari-iohub/assets/67518483/3f7bedbf-ac19-4bda-9a27-cfee6af54acd
+
+## Full workflow
+
+https://github.com/czbiohub-sf/napari-iohub/assets/67518483/c0a7ca07-c0ce-4acf-8851-e4168b20f1c9
+
