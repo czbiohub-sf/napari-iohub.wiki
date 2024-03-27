@@ -30,8 +30,10 @@ https://github.com/czbiohub-sf/napari-iohub/assets/67518483/ef9028fd-d53c-4e4c-a
 
 Napari has built-in key bindings for frequent operations in annotation. For example, when a labels layer is selected:
 
-- Numbers select tools (e.g. <kbd>3</kbd> switches to paint bucket)
-- <kbd>-</kbd> and <kbd>=</kbd> change the current label value
+- Numbers select tools in their displayed order in layer controls
+  - <kbd>3</kbd> switches to paint bucket
+  - <kbd>5</kbd> switches to drag
+- <kbd>-</kbd> (minus) and <kbd>=</kbd> (plus) change the current label value
 - <kbd>v</kbd> toggles the visibility of the current layer
 
 ## Save
