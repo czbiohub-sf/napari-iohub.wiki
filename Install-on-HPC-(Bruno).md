@@ -64,7 +64,7 @@ git clone https://github.com/czbiohub/napari-iohub.git
 Then install the downloaded package with `pip`:
 
 ```sh
-pip install napari-iohub
+pip install ./napari-iohub
 ```
 
 Then launch napari with the plugin's main widget:
