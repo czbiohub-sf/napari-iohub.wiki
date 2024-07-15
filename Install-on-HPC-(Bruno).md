@@ -16,13 +16,13 @@ Make a new environment in your `/hpc/mydata/first.last` folder. We recommend usi
 
 ```sh
 # this command will ask for user confirmation
-mamba create -p /hpc/mydata/<first.last>/envs/ndutils python=3.11
+mamba create -p /hpc/mydata/first.last/envs/ndutils python=3.11
 ```
 
 Activate the new environment:
 
 ```sh
-mamba activate /hpc/mydata/<first.last>/envs/ndutils
+conda activate /hpc/mydata/first.last/envs/ndutils
 ```
 
 From now on, all of the commands should be executed in this environment.
