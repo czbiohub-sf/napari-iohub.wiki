@@ -56,7 +56,6 @@ Installing the plugin requires cloning (downloading) the repository.
 An example cloning command would be:
 
 ```sh
-# this may prompt for user name and password
 git clone https://github.com/czbiohub/napari-iohub.git
 ```
 
