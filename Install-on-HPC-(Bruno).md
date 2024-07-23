@@ -53,8 +53,7 @@ Refer to [napari's documentation](https://napari.org/stable/tutorials/fundamenta
 ### Install the plugin
 
 Installing the plugin requires cloning (downloading) the repository.
-Since this is a private repository, the user will need to verify their GitHub account.
-See [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) for instructions. An example cloning command would be:
+An example cloning command would be:
 
 ```sh
 # this may prompt for user name and password
