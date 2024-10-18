@@ -1,5 +1,7 @@
 This page introduces the widget `Single-cell features`.
 
+The demo files can be found [here](https://public.czbiohub.org/comp.micro/viscy/DynaCLR_demo/).
+
 ## Launch
 
 ### From CLI
