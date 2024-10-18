@@ -1,3 +1,7 @@
+> [!NOTE]
+> We maintain a [shared environment](https://github.com/czbiohub-sf/napari-iohub/wiki/Shared-environment-on-HPC-(Bruno)) on Bruno.
+> Most users should use it unless additional packages are required.
+
 This guide only applies to Bruno, the Biohub's on-site HPC system.
 
 ## Make a virtual environment
