@@ -1,5 +1,5 @@
 > [!NOTE]
-> New users are advised to use [`ndutils-env`](https://github.com/czbiohub-sf/compmicro-ndutils-env) instead.
+> New users who do not need tracking and cluster visualization are advised to use [`ndutils-env`](https://github.com/czbiohub-sf/compmicro-ndutils-env) instead.
 
 A shared conda environment is maintained on Bruno, the Biohub's onsite HPC system.
 
