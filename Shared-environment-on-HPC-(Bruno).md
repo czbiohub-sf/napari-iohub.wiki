@@ -31,7 +31,6 @@ Then select plugins from napari's context menu.
 - napari-ome-zarr
 - napari-animation
 - napari-clusters-plotter
-- ultrack
 
 ## Issues
 
