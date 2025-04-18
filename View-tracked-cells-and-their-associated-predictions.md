@@ -18,16 +18,6 @@ When installing from scratch, there's also a shortcut that installs napari too:
 pip install ".napari-iohub[all]"
 ```
 
-### Apple silicon
-
-For macOS running on Apple Silicon (M-series SoC) machines, install `higra` via `conda-forge` ___before___ installing anything else in a clean environment ([upstream issue](https://github.com/higra/Higra/issues/249)):
-
-```sh
-conda create -n clustering -c conda-forge python=3.11 higra
-conda activate clustering
-pip install "./napari-iohub[all]"
-```
-
 ## Launch
 
 ### From CLI
